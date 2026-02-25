@@ -1,3 +1,9 @@
+<img width="1634" height="838" alt="image" src="https://github.com/user-attachments/assets/c6a445a2-b234-4681-8b4d-7722114cc53b" />
+<img width="1633" height="841" alt="image" src="https://github.com/user-attachments/assets/f0e64be2-327a-4b1a-9b11-43ec34bfba7a" />
+<img width="1639" height="845" alt="image" src="https://github.com/user-attachments/assets/14719af3-6861-4877-926d-6e765a9b97bb" />
+
+
+
 # Cloud9-Superstore-PowerBi-Dashboard-
 This project is a multi-page Power BI dashboard developed to analyze overall business performance across sales, profit, product categories, and regional markets.
 
